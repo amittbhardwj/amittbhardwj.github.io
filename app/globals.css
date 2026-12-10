@@ -311,3 +311,34 @@ body {
 .form-input::placeholder {
   color: rgba(148, 163, 184, 0.5);
 }
+
+/* Native modal dialog (case study reader) */
+dialog.case-study-dialog {
+  margin: auto;
+  padding: 0;
+  max-width: 56rem;
+  width: calc(100% - 2rem);
+  max-height: calc(100dvh - 3rem);
+  background: #0d0d16;
+  color: var(--foreground);
+  border: 1px solid rgba(124, 58, 237, 0.35);
+  border-radius: 1rem;
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.7), 0 0 60px rgba(124, 58, 237, 0.14);
+}
+
+dialog.case-study-dialog[open] {
+  display: flex;
+  flex-direction: column;
+}
+
+dialog.case-study-dialog:modal {
+  overscroll-behavior: contain;
+}
+
+dialog.case-study-dialog::backdrop {
+  background: rgba(4, 4, 10, 0.78);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  overflow: hidden;
+  overscroll-behavior: contain;
+}

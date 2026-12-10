@@ -74,10 +74,10 @@ export default function Hero() {
             <span className="ml-2">→</span>
           </button>
           <button
-            onClick={() => scrollTo("#experience")}
+            onClick={() => scrollTo("#projects")}
             className="btn-secondary text-base px-8 py-3"
           >
-            View My Work
+            View Case Studies
           </button>
         </div>
       </div>
