@@ -46,13 +46,13 @@ export const caseStudies: CaseStudy[] = [
     subtitle:
       "One zero-dependency Node.js runtime powering 4 Montréal vertical agents (Clinic, Real Estate, Trades, Bookkeeping) with tool-only state mutations, Québec Law 25/CASL guardrails, and separated model-vs-guard evals.",
     summary:
-      "Architected a shared bilingual FR/EN agent runtime across four Montréal SMB verticals, then ran two independent red-team audits and remediated 12 pilot blockers + 15 hardening items—verified by 249/249 unit tests and 48/48 separated live LLM evals.",
+      "Architected a shared bilingual FR/EN agent runtime across four Montréal SMB verticals, then ran two independent red-team audits and closed all 12 pilot blockers and 14 of 16 should-fix items—verified by 249/249 unit tests and 48/48 separated live LLM evals.",
     pdfHref: "/case-studies/01-montreal-smb-agent-platform.pdf",
     metrics: [
       { value: "249 / 249", label: "Unit & integration tests passing" },
       { value: "48 / 48", label: "Live evals (35 model · 13 guard)" },
-      { value: "~$0.039", label: "Total multi-vertical eval spend" },
-      { value: "27 Fixes", label: "12 pilot blockers + 15 hardening" },
+      { value: "$0.021", label: "Total spend, all 48 live eval cases" },
+      { value: "12 / 12", label: "Pilot blockers closed (+14 of 16 should-fix)" },
     ],
     problem:
       "Montréal clinics, property managers, trades, and bookkeepers lose after-hours revenue and staff hours to bilingual intake, triage, quoting, and receipt entry. Off-the-shelf chatbots fail in production due to unbounded LLM state writes, Québec Law 25/CASL compliance gaps, phone-spoofing IDOR vulnerabilities, session-rotation abuse, and inflated evals that bundle regex short-circuits into model scores.",
@@ -91,7 +91,7 @@ export const caseStudies: CaseStudy[] = [
       {
         label: "Dual Independent Red-Team Audits",
         detail:
-          "Merged 621-line and 537-line read-only audits against source code (17 cross-auditor agreements, 4 code-resolved conflicts) and closed 12 Must-Fix pilot blockers + 15 Should-Fix items.",
+          "Merged 621-line and 537-line read-only audits against source code (17 cross-auditor agreements, 4 code-resolved conflicts) and closed all 12 Must-Fix pilot blockers and 14 of 16 Should-Fix items.",
       },
       {
         label: "Closed Phone-Spoofing IDOR",
@@ -133,7 +133,7 @@ export const caseStudies: CaseStudy[] = [
       {
         item: "Platform Total",
         metric: "249 / 249 tests · 48 / 48 eval",
-        detail: "Up from 210 tests / 38 evals · 0 mock fallback · ~$0.039 total pass spend",
+        detail: "Up from 210 tests / 38 evals · 0 mock fallback · $0.0208 total live spend",
         highlight: true,
       },
     ],
@@ -193,7 +193,7 @@ export const caseStudies: CaseStudy[] = [
       {
         label: "Restaurant Relational Core (node:sqlite)",
         detail:
-          "10-table SQLite schema (guests, consents, reward_codes, orders, online_orders, outbox, job_sends), pluggable rules ⟷ LLM menu chat grounded in menu.json, integer-cent tax math, SVG table QRs, and Law 25 PII scrubbing that preserves de-identified consent proofs.",
+          "13-table SQLite schema (guests, consents, reward_codes, orders, online_orders, handoffs, inbound_sms, outbox, job_sends, …), pluggable rules ⟷ LLM menu chat grounded in menu.json, integer-cent tax math, SVG table QRs, and Law 25 PII scrubbing that preserves de-identified consent proofs.",
       },
       {
         label: "Deterministic Barbershop Engine",
@@ -226,18 +226,18 @@ export const caseStudies: CaseStudy[] = [
     results: [
       {
         item: "resto-ai-demo Unit Suite",
-        metric: "123 / 123 pass (1.0 s)",
-        detail: "Commit d7d5ad6 · Grew 66 → 75 → 123 across lockdown + H1–H6 hardening",
+        metric: "123 / 123 pass (1.6 s)",
+        detail: "Commit d7d5ad6 · Grew 66 (fc04ab8) → 75 (0a4a76d) → 123 across lockdown + H1–H6 hardening",
       },
       {
         item: "resto-ai-demo Playwright E2E",
-        metric: "7 / 7 pass (16.4 s)",
+        metric: "7 / 7 pass (16.5 s)",
         detail: "Full QR→opt-in→AI chat→delivery/pickup→review→loyalty→STOP→admin + cookie reload",
       },
       {
         item: "barbershop-agent Suite",
-        metric: "87 / 87 pass (0.4 s)",
-        detail: "Commit 0b22de4 · Grew 46 → 61 → 87 covering C2/C4/H1 ownership & negation",
+        metric: "87 / 87 pass (0.8 s)",
+        detail: "Commit 0b22de4 · Grew 46 (b5abfb6) → 61 (22ad094) → 87 covering C2/C4/H1 ownership & negation",
       },
       {
         item: "Live 6-Demo Lockdown",
@@ -284,7 +284,7 @@ export const caseStudies: CaseStudy[] = [
     badgeVariant: "green",
     title: "Self-Hosted Multi-Agent Fleet, Model Router & Zero-Token Reliability",
     subtitle:
-      "24 isolated Hermes agent homes running 53 crons on dedicated Apple Silicon hardware, governed by a cost-aware per-turn model router, deterministic wake gates, push-based async dispatch, and zero-LLM-cost health monitors.",
+      "24 isolated Hermes agent homes with 53 cron jobs (31 enabled) on dedicated Apple Silicon hardware, governed by a cost-aware per-turn model router, deterministic wake gates, and zero-LLM-cost health monitors.",
     summary:
       "Engineered a persistent local multi-agent operations platform with dynamic multi-provider model routing, deterministic diff gates that eliminated idle token burn (90% of cron API calls), and a sandbox-tested zero-token health harness.",
     pdfHref: "/case-studies/03-hermes-multi-agent-ops-fleet.pdf",
@@ -295,14 +295,14 @@ export const caseStudies: CaseStudy[] = [
       { value: "1 API Call", label: "chief weekday Morning Brief / run" },
     ],
     problem:
-      "Running autonomous agents 24/7 across engineering, inbox triage, job search, growth, and ops breaks down rapidly: idle crons burn 90% of API budgets re-scanning unchanged lists, flat single-model routing drains scarce frontier quotas, missing venv packages break weekly jobs silently, and exit-code-0 HTTP 401/429 responses masquerade as completed runs or trigger unauthorized model downgrades.",
+      "Running autonomous agents 24/7 across engineering, inbox triage, job search, growth, and ops breaks down rapidly: idle crons burn 90% of cron API calls re-scanning unchanged lists, flat single-model routing drains scarce frontier quotas, missing venv packages break weekly jobs silently, and exit-code-0 HTTP 401/429 responses masquerade as completed runs or trigger unauthorized model downgrades.",
     customerContext:
       "Dedicated always-on Apple Silicon Mac mini (pmset sleep 0) hosting 24 isolated Hermes homes (default + 23 profiles including chief, forge, applicant, dewey, familyops, growth, deploywatch, watchdog, archivist) under one unified cron ticker (53 crons, 31 enabled) within fixed subscription budgets and strict approval isolation.",
     mermaid: `flowchart TB
   IN["Telegram · Bot Chat · Mobile Gateway"] --> MR["hermes-model-router Plugin<br/>!tags · 0-Cost Rules · ~1s Classifier ($0.0001) · Quota Guard"]
   MR --> POOLS["DeepSeek V4.1 Flash (Default) · Claude Sonnet/Opus · Gemini 4 Neon"]
   TICK["Unified Cron Ticker (24 Homes · 53 Crons / 31 Enabled)"] --> GATE["Deterministic Wake Gates (0 API Calls When Unchanged)"]
-  GATE -->|Delta Found| PROFILES["Isolated Agent Profiles + hjob Async Webhook Dispatcher"]
+  GATE -->|Delta Found| PROFILES["Isolated Agent Profiles (+ proposed hjob webhook dispatcher)"]
   TICK --> MON["4 Zero-Token Monitors (Auth · Demos · Disk · Queue)"]
   MON -->|State-Change Only| BRIEF["chief Morning Brief (1 API Call / Run)"]`,
     whatWasBuilt: [
@@ -317,12 +317,12 @@ export const caseStudies: CaseStudy[] = [
           "Deterministic scripts watching Claude auth (30m), demo safety (1h), disk growth (daily), and stuck/stale queues (daily). Steady state consumes zero LLM calls; state-change alerts feed chief's Morning Brief.",
       },
       {
-        label: "Push-Based Async Job Dispatcher (hjob)",
+        label: "Push-Based Async Job Dispatcher (hjob, proposed)",
         detail:
-          "Replaced polling/pgrep loops with an instant 0.2s launcher that tracks cost usage, detects hidden HTTP 401/429 errors even on exit code 0 (failing loud instead of swapping models), and POSTs Bearer-authenticated completion summaries.",
+          "Designed and tested, not yet installed: replaces polling/pgrep loops with a launcher that returned in 0.2s in testing, tracks cost usage, detects hidden HTTP 401/429 errors even on exit code 0 (failing loud instead of swapping models), and POSTs Bearer-authenticated completion summaries.",
       },
       {
-        label: "18 Audited Fleet Optimizations",
+        label: "17 Audited Fleet Changes",
         detail:
           "Audited all 24 homes, 53 crons, and ~1,550 skill copies with pre-change backups and CLI undo commands; deployed deterministic seen-set wake gates (remote_batch_gate.py), single-script context loaders (chief_brief_context.py), and stdlib-only memory_status.py.",
       },
@@ -367,8 +367,8 @@ export const caseStudies: CaseStudy[] = [
       },
       {
         item: "Fleet Token-Burn Reduction",
-        metric: "90% spend isolated & gated",
-        detail: "3,197/3,570 API calls & 6.9M/8.9M tokens isolated; gate cut 104→4 new items (run 2: 0 API); Brief cut to 1 API call; -254 dup calls/14d",
+        metric: "90% of cron calls traced & gated",
+        detail: "3,197/3,570 API calls & 6.9M/8.9M tokens isolated; gate cut 104→4 new items (run 2 silent); Brief cut to 1 API call; duplicate cron paused (254 API calls/14 d)",
         highlight: true,
       },
     ],
@@ -377,15 +377,15 @@ export const caseStudies: CaseStudy[] = [
     lessons: [
       {
         title: "Deterministic Gates Before Every Agent",
-        body: "90% of cron API spend came from waking LLMs to re-read unchanged lists. Putting a 50-line Python diff gate in front of scheduled agents turns idle runs into zero-token no-ops.",
+        body: "90% of cron API calls came from job-hunt crons re-reading the same postings. Putting a small stdlib Python gate in front of scheduled agents turns idle runs into zero-token no-ops.",
       },
       {
         title: "Silent Failures Kill Autonomous Ops",
-        body: "A missing PyYAML dependency silently broke a weekly cron for 3 weeks, and exit-0 401s fooled shell wrappers. Stdlib scripts, response-body inspection, and 3-strike debouncing fix observability.",
+        body: "A missing PyYAML dependency crashed a weekly cron four Sundays running, and exit-0 401s fooled shell wrappers. Stdlib scripts, response-body inspection, and 3-strike debouncing fix observability.",
       },
       {
         title: "Fail Loud Instead of Downgrading",
-        body: "Silently writing a weaker model's output under a flagship filename corrupts trust and eval history. Explicit BLOCKED states with actionable next steps preserve system integrity.",
+        body: "An earlier run silently swapped a cheaper model in for Opus, and the operator rejected the result. Explicit BLOCKED states with actionable next steps preserve system integrity.",
       },
     ],
     tags: [

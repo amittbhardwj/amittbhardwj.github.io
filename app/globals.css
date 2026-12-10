@@ -317,8 +317,9 @@ dialog.case-study-dialog {
   margin: auto;
   padding: 0;
   max-width: 56rem;
-  width: calc(100% - 2rem);
-  max-height: calc(100dvh - 3rem);
+  width: calc(100% - 1.5rem);
+  max-height: calc(100dvh - 2rem);
+  overflow: hidden;
   background: #0d0d16;
   color: var(--foreground);
   border: 1px solid rgba(124, 58, 237, 0.35);

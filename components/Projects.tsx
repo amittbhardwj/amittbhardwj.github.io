@@ -274,9 +274,9 @@ export default function Projects() {
         {activeStudy && (
           <>
             {/* Sticky Modal Header */}
-            <div className="flex items-start justify-between gap-4 px-6 py-5 border-b border-white/10 bg-[#10101b] rounded-t-2xl shrink-0">
-              <div>
-                <div className="flex items-center gap-2.5 mb-1.5">
+            <div className="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-3 sm:gap-4 px-4 sm:px-6 py-4 sm:py-5 border-b border-white/10 bg-[#10101b] rounded-t-2xl shrink-0 min-w-0">
+              <div className="min-w-0">
+                <div className="flex flex-wrap items-center gap-2 mb-1.5">
                   <span className="text-xs font-mono text-purple-400 uppercase tracking-widest">
                     Case Study {activeStudy.number}
                   </span>
@@ -286,18 +286,18 @@ export default function Projects() {
                 </div>
                 <h1
                   id={titleId}
-                  className="text-xl md:text-2xl font-bold text-white leading-snug"
+                  className="text-lg sm:text-xl md:text-2xl font-bold text-white leading-snug break-words"
                 >
                   {activeStudy.title}
                 </h1>
               </div>
 
-              <div className="flex items-center gap-2 shrink-0">
+              <div className="flex items-center gap-2 shrink-0 self-start">
                 <a
                   href={activeStudy.pdfHref}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="btn-secondary text-xs px-3 py-2 inline-flex items-center gap-1"
+                  className="btn-secondary text-xs px-3 py-2 inline-flex items-center gap-1 whitespace-nowrap"
                 >
                   1-Page PDF ↗
                 </a>
@@ -306,7 +306,7 @@ export default function Projects() {
                     type="submit"
                     autoFocus
                     aria-label="Close case study"
-                    className="rounded-lg border border-white/15 bg-white/5 hover:bg-white/10 text-slate-300 hover:text-white px-3 py-2 text-xs font-medium transition-colors"
+                    className="rounded-lg border border-white/15 bg-white/5 hover:bg-white/10 text-slate-300 hover:text-white px-3 py-2 text-xs font-medium transition-colors whitespace-nowrap"
                   >
                     ✕ Close
                   </button>
@@ -315,7 +315,7 @@ export default function Projects() {
             </div>
 
             {/* Scrollable Modal Body */}
-            <div className="overflow-y-auto px-6 py-6 space-y-6">
+            <div className="overflow-y-auto overflow-x-hidden min-w-0 px-4 sm:px-6 py-5 sm:py-6 space-y-6">
               {/* Metrics */}
               <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
                 {activeStudy.metrics.map((m) => (
@@ -354,8 +354,8 @@ export default function Projects() {
               </div>
 
               {/* Architecture Diagram + Mermaid Source Toggle */}
-              <div className="rounded-xl bg-white/[0.02] border border-white/10 p-4">
-                <div className="flex items-center justify-between gap-2 mb-3">
+              <div className="rounded-xl bg-white/[0.02] border border-white/10 p-4 min-w-0">
+                <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
                   <h2 className="text-xs font-mono text-purple-400 uppercase tracking-widest">
                     3. System Architecture
                   </h2>
@@ -367,11 +367,11 @@ export default function Projects() {
                     {showMermaid ? "Hide Mermaid Source" : "View Mermaid Source"}
                   </button>
                 </div>
-                <div className="rounded-lg bg-[#090910] border border-white/5 p-3">
+                <div className="rounded-lg bg-[#090910] border border-white/5 p-3 overflow-x-auto">
                   <ArchitectureDiagram id={activeStudy.id} />
                 </div>
                 {showMermaid && (
-                  <pre className="mt-3 p-3 rounded-lg bg-black/50 border border-white/10 text-xs font-mono text-slate-300 overflow-x-auto leading-relaxed">
+                  <pre className="mt-3 p-3 rounded-lg bg-black/50 border border-white/10 text-xs font-mono text-slate-300 overflow-x-auto max-w-full leading-relaxed">
                     <code>{activeStudy.mermaid}</code>
                   </pre>
                 )}
@@ -409,11 +409,11 @@ export default function Projects() {
               </div>
 
               {/* Verified Results Table */}
-              <div className="rounded-xl bg-white/[0.02] border border-white/8 p-4">
+              <div className="rounded-xl bg-white/[0.02] border border-white/8 p-4 min-w-0">
                 <h2 className="text-xs font-mono text-emerald-400 uppercase tracking-widest mb-3">
                   6. Verified Results
                 </h2>
-                <div className="overflow-x-auto">
+                <div className="overflow-x-auto max-w-full">
                   <table className="w-full text-left border-collapse text-xs">
                     <thead>
                       <tr className="border-b border-white/10 text-slate-400">

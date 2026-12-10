@@ -204,8 +204,8 @@ export default function ArchitectureDiagram({ id }: ArchitectureDiagramProps) {
       <line x1="566" y1="37" x2="586" y2="37" stroke="#34d399" strokeWidth="1.4" markerEnd="url(#d-arr3)" />
 
       <rect x="588" y="8" width="168" height="58" rx="8" fill="rgba(245,158,11,0.14)" stroke="#fbbf24" strokeWidth="1.2" />
-      <text x="672" y="25" textAnchor="middle" fontSize="8.6" fontWeight="700" fill="#fef3c7">hjob Async Dispatcher</text>
-      <text x="672" y="39" textAnchor="middle" fontSize="7.3" fill="#fde68a">0.2s Return · Bearer Webhook</text>
+      <text x="672" y="25" textAnchor="middle" fontSize="8.6" fontWeight="700" fill="#fef3c7">hjob Dispatcher (proposed)</text>
+      <text x="672" y="39" textAnchor="middle" fontSize="7.3" fill="#fde68a">Tested: 0.2s Return · Webhook</text>
       <text x="672" y="51" textAnchor="middle" fontSize="7.3" fill="#fcd34d">Loud 401/429 Fail · No Swap</text>
 
       <rect x="4" y="90" width="194" height="60" rx="8" fill="rgba(255,255,255,0.05)" stroke="#94a3b8" strokeWidth="1.2" />
