@@ -49,7 +49,7 @@ export default function About() {
               About Me
             </span>
             <h2 className="text-4xl md:text-5xl font-bold text-white mb-6 leading-tight">
-              Backend engineer turned{" "}
+              Backend developer turned{" "}
               <span className="gradient-text">AI builder</span>
             </h2>
             <div className="space-y-4 text-slate-400 text-base leading-relaxed">
