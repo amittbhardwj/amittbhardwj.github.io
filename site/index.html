@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><title>Amitt Bhardwj | Forward Deployed AI Developer, Montréal</title><meta name="description" content="Amitt Bhardwj is a Python and AI developer in Montréal who ships AI agents and LLM document extraction into the tools teams already use. Open to full-time and contract roles."/><meta name="author" content="Amitt Bhardwj"/><meta name="robots" content="index, follow"/><link rel="author" href="https://www.linkedin.com/in/amitt-bhardwj-7b9303290/"/><link rel="icon" href="/favicon.svg"/><link rel="canonical" href="https://amittbhardwj.github.io/"><meta property="og:title" content="Amitt Bhardwj | Forward deployed AI developer, Montréal"/><meta property="og:description" content="AI agents, LLM extraction and evaluation, Python services and the interfaces people use. Experience across finance, rail and aerospace."/><meta property="og:url" content="https://amittbhardwj.github.io/"/><meta property="og:type" content="profile"/><meta property="og:locale" content="en_CA"/><meta name="twitter:card" content="summary"/><meta name="twitter:title" content="Amitt Bhardwj | Forward deployed AI developer, Montréal"/><meta name="twitter:description" content="AI agents, LLM extraction and evaluation, Python services and the interfaces people use."/><meta name="theme-color" content="#ffffff">
+<link rel="stylesheet" href="/assets/fde-v2.css">
+<style>.mark{color:#fff;font-size:12px;font-weight:700;letter-spacing:.02em}.links-card{display:flex;flex-direction:column;justify-content:center}.links-card a{display:flex;justify-content:space-between;gap:12px;padding:14px 0;border-bottom:1px solid var(--line);text-decoration:none;font-weight:600}.links-card a:last-child{border-bottom:0}.links-card a span{color:var(--ink-3);font-weight:500}</style>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to content</a>
+<header id="hdr"><div class="wrap nav">
+  <a class="brand" href="#main-content"><span class="mark" aria-hidden="true">AB</span>Amitt Bhardwj</a>
+  <nav class="nav-links" aria-label="Main">
+    <a href="#demos">Demos</a><a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a>
+    <a class="btn btn-dark btn-sm" href="https://calendly.com/amitt-bhardwj" target="_blank" rel="noopener">Book a call</a>
+  </nav>
+</div></header>
+
+<main id="main-content"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Amitt Bhardwj", "jobTitle": "AI and Python Developer", "url": "https://amittbhardwj.github.io/", "email": "mailto:amitt.bhardwj@gmail.com", "address": {"@type": "PostalAddress", "addressLocality": "Montréal", "addressRegion": "QC", "addressCountry": "CA"}, "alumniOf": {"@type": "CollegeOrUniversity", "name": "Concordia University"}, "knowsAbout": ["Forward deployed engineering", "Applied AI", "AI agents", "LLM evaluation", "OCR and structured extraction", "Python", "Flask", "FastAPI", "Vue 3", "React"], "sameAs": ["https://www.linkedin.com/in/amitt-bhardwj-7b9303290/", "https://github.com/amittbhardwj", "https://pbxmtl.ca/en/"]}</script>
+<section class="hero">
+  <div class="mesh" aria-hidden="true"><i></i><i></i><i></i></div>
+  <div class="wrap">
+    <span class="eyebrow reveal"><span class="dot"></span>Forward deployed AI developer · Montréal · Available now</span>
+    <h1 id="h1" aria-label="AI that works inside your team.">AI that works <span class="grad">inside</span> your team.</h1>
+    <p class="lede reveal d1">I'm Amitt Bhardwj, a Python and AI developer. I sit with the team, learn how the work really gets done, and ship AI into the tools people already use, measured before anyone has to trust it.</p>
+    <div class="hero-actions reveal d2">
+      <a class="btn btn-dark" href="#work">See my work <span aria-hidden="true">→</span></a>
+      <a class="btn btn-ghost" href="https://calendly.com/amitt-bhardwj" target="_blank" rel="noopener">Book a 20-minute call</a>
+    </div>
+    <div class="hero-foot reveal d3">
+      <div><strong>Agents and extraction</strong>Documents in, clean data out</div>
+      <div><strong>Evaluation built in</strong>Accuracy, cost and speed on every run</div>
+      <div><strong>Open to roles</strong>Full-time or contract, can work in Canada</div>
+    </div>
+  </div>
+</section>
+
+<section class="dark" id="demos">
+  <div class="wrap">
+    <p class="kicker reveal">Live demos</p>
+    <h2 class="reveal d1">Don't take my word for it. Try it.</h2>
+    <p class="sub reveal d2">Three small versions of the work I build for teams. Every example uses made-up sample data.</p>
+
+    <div class="seg reveal d3" role="tablist" aria-label="Demos">
+      <span class="pill" aria-hidden="true"></span>
+      <button role="tab" aria-selected="true" aria-controls="p-extract" data-tab="p-extract">Document extraction</button>
+      <button role="tab" aria-selected="false" aria-controls="p-agent" data-tab="p-agent">Business agent</button>
+      <button role="tab" aria-selected="false" aria-controls="p-eval" data-tab="p-eval">Evaluation dashboard</button>
+    </div>
+
+    <div class="window reveal">
+      <div class="chrome"><i></i><i></i><i></i><span id="chrome-title">extract · sample documents</span></div>
+
+      <div class="panel on" id="p-extract" role="tabpanel">
+        <div class="chips" id="docchips">
+          <button class="chip on" data-doc="0">Supplier invoice</button>
+          <button class="chip" data-doc="1">Purchase order</button>
+          <button class="chip" data-doc="2">Service quote</button>
+        </div>
+        <div class="two">
+          <div>
+            <p class="label">Input</p>
+            <div class="doc" id="doc"></div>
+            <div style="margin-top:16px"><button class="btn btn-run" id="run-extract">Run extraction</button></div>
+          </div>
+          <div>
+            <p class="label">Structured output</p>
+            <div id="out" class="empty">Pick a document and run it.<br>Fields appear with a confidence score, then validation checks run.</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel" id="p-agent" role="tabpanel">
+        <p style="margin:0 0 14px;color:#a4a9b8;font-size:14.5px">An intake agent for a sample AV rental shop. It reads a request, checks the calendar and price list, drafts a quote, and hands it to a person to approve.</p>
+        <div class="chips" id="agentchips">
+          <button class="chip" data-q="0">Projector and sound for Friday, 60 people</button>
+          <button class="chip" data-q="1">How much for a conference in March?</button>
+          <button class="chip" data-q="2">Can I move my booking to the 21st?</button>
+        </div>
+        <div class="two">
+          <div><p class="label">Conversation</p><div class="chat" id="chat"><div class="msg bot">Hi, I can check dates and prices for you. What do you need?</div></div></div>
+          <div><p class="label">What the agent is doing</p><div class="trace" id="trace"></div><div class="handoff" id="handoff">Quote drafted. Waiting for a person on the team to approve it before it goes to the customer.</div></div>
+        </div>
+      </div>
+
+      <div class="panel" id="p-eval" role="tabpanel">
+        <div class="chips" id="evalchips">
+          <button class="chip on" data-v="0">Prompt v1</button>
+          <button class="chip" data-v="1">Prompt v2 with validation</button>
+        </div>
+        <div class="kpis">
+          <div class="kpi"><span>Field accuracy</span><strong data-k="acc">0%</strong><em data-d="acc"></em></div>
+          <div class="kpi"><span>Sent to review</span><strong data-k="rev">0</strong><em data-d="rev"></em></div>
+          <div class="kpi"><span>Avg. time per document</span><strong data-k="lat">0.0s</strong><em data-d="lat"></em></div>
+          <div class="kpi"><span>Cost per 100 documents</span><strong data-k="cost">$0.00</strong><em data-d="cost"></em></div>
+        </div>
+        <div class="two">
+          <div><p class="label">Accuracy by field</p><div class="bars" id="bars"></div></div>
+          <div><p class="label">Where it went wrong</p><table class="errs"><thead><tr><th>Field</th><th>What happened</th></tr></thead><tbody id="errs"></tbody></table></div>
+        </div>
+        <p class="note">Sample run on 50 synthetic documents. Figures are illustrative, not from a client project.</p>
+      </div>
+    </div>
+    <p class="note" style="color:#6c7182">These demos replay sample runs on made-up data, so nothing you click here is sent anywhere.</p>
+  </div>
+</section>
+
+<section id="approach">
+  <div class="wrap">
+    <p class="kicker reveal">How I work</p>
+    <h2 class="reveal d1">Close to the problem, all the way to production.</h2>
+    <p class="sub reveal d2">Forward deployed means I work where the work happens, not from a slide deck.</p>
+    <div class="grid4">
+      <article class="card reveal"><span class="num">01</span><h3>Learn the work</h3><p>Sit with the people who do it, map their data, their edge cases and where time is lost.</p></article>
+      <article class="card reveal d1"><span class="num">02</span><h3>Build AI into it</h3><p>Extraction, agents and tool calls around local or hosted models, wired into the systems the team already runs.</p></article>
+      <article class="card reveal d2"><span class="num">03</span><h3>Measure before trusting</h3><p>Evaluation on real cases, so everyone can see where the model is right and where a person should check.</p></article>
+      <article class="card reveal d3"><span class="num">04</span><h3>Ship and hand over</h3><p>Tested services, clear docs and a team that knows how to run it after I leave.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="soft" id="work">
+  <div class="wrap">
+    <p class="kicker reveal">Selected work</p>
+    <h2 class="reveal d1">Things I designed and built myself.</h2>
+    <div class="grid2">
+      <article class="card work reveal">
+        <p class="meta">Case study 01 · applied AI and platform design</p>
+        <h3>Bilingual agent platform for Montréal small businesses</h3>
+        <ul><li>One French and English agent runtime shared by four agents: clinic, real estate, trades and bookkeeping.</li><li>The model never writes to storage directly. Every change goes through validated tools, and bookkeeping entries always wait for a person.</li><li>Two red-team audits, with 249 of 249 tests and 48 of 48 live evaluations passing.</li></ul>
+        <a class="tlink" href="/case-studies/01-montreal-smb-agent-platform.pdf" target="_blank" rel="noopener">Read the case study (PDF) ↗</a>
+        <div class="tags"><span>Tool-calling agents</span><span>Evaluation</span><span>Québec Law 25</span><span>Security</span></div>
+      </article>
+      <article class="card work reveal d1">
+        <p class="meta">Case study 02 · transactional AI</p>
+        <h3>SMS and web agents for a restaurant and a barbershop</h3>
+        <ul><li>Restaurant ordering with grounded menu and allergen answers, and barbershop booking with a waitlist that fills cancelled slots.</li><li>Two-step confirmations before anything changes an order or a booking.</li><li>466 automated tests across six hosted demos, each locked down with process isolation.</li></ul>
+        <a class="tlink" href="/case-studies/02-transactional-sms-web-agents.pdf" target="_blank" rel="noopener">Read the case study (PDF) ↗</a>
+        <div class="tags"><span>Node.js</span><span>Playwright</span><span>Twilio</span><span>Two-step confirmation</span></div>
+      </article>
+      <article class="card work reveal">
+        <p class="meta">Case study 03 · multi-agent operations</p>
+        <h3>Self-hosted multi-agent fleet with a model router</h3>
+        <ul><li>24 isolated agents and 53 scheduled jobs on dedicated Apple Silicon hardware.</li><li>A per-turn model router that sends each task to the cheapest model that can do it.</li><li>Wake gates that cut about 90% of scheduled model calls, plus health checks that cost no tokens.</li></ul>
+        <a class="tlink" href="/case-studies/03-hermes-multi-agent-ops-fleet.pdf" target="_blank" rel="noopener">Read the case study (PDF) ↗</a>
+        <div class="tags"><span>Python</span><span>Multi-agent systems</span><span>Model routing</span><span>Cost control</span></div>
+      </article>
+      <article class="card work reveal d1">
+        <p class="meta">Independent product · designed and built</p>
+        <h3>Ramath+, a bilingual tutoring platform</h3>
+        <ul><li>French and English interface from one code base.</li><li>Verified accounts for parents and the tutor, session booking and a private online classroom.</li><li>Requirements, build, testing, deployment and documentation, end to end.</li></ul>
+        <a class="tlink" href="https://pbxmtl.ca/en/work/ramath-plus/" target="_blank" rel="noopener">Read the case study ↗</a><a class="tlink" href="https://www.ramathplus.ca" target="_blank" rel="noreferrer">See it live ↗</a>
+        <div class="tags"><span>Full stack</span><span>Bilingual</span><span>Booking</span><span>Accounts</span></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap about">
+    <div>
+      <p class="kicker reveal">About</p>
+      <h2 class="reveal d1">Developer first, across industries.</h2>
+      <p class="sub reveal d2">Python, data and full-stack work in finance, rail and aerospace, now focused on putting AI to work inside real teams.</p>
+      <a class="cv reveal d3" href="/assets/amitt-bhardwj-cv.pdf" download>Download CV (PDF) <span aria-hidden="true">↓</span></a>
+    </div>
+    <div>
+      <div class="timeline reveal">
+        <div class="role"><span class="when">2026</span><div><h3>AI Software Engineer <span>· Pratt &amp; Whitney · contract</span></h3></div></div>
+        <div class="role"><span class="when">2023 to 2026</span><div><h3>Freelance Full-Stack Developer <span>· Self-employed</span></h3><p>Web applications and technical prototypes with Python, Flask/FastAPI, React/Vue, Node.js and PostgreSQL, including Ramath+.</p></div></div>
+        <div class="role"><span class="when">2022 to 2023</span><div><h3>Python Developer <span>· Morgan Stanley</span></h3><p>Modernized Python 2 components to Python 3 and built workflows for financial operations and lifecycle-file processing.</p></div></div>
+        <div class="role"><span class="when">2021</span><div><h3>Software Developer <span>· CN</span></h3><p>Python/Flask services, REST APIs and PostgreSQL for railway operations; PySpark and Databricks.</p></div></div>
+      </div>
+      <p class="small">Earlier: Ericsson, Rolls-Royce and CONCURED. M.Eng. Software Engineering, Concordia University (2019).</p>
+      <div class="stack reveal">
+        <div><strong>Applied AI</strong><p>Agents, extraction, prompt design, validation, evaluation, local LLMs, tool orchestration</p></div>
+        <div><strong>Backend and data</strong><p>Python, Flask, FastAPI, Node.js, PostgreSQL, pandas, scikit-learn, PySpark</p></div>
+        <div><strong>Frontend and delivery</strong><p>Vue 3, React, TypeScript, Docker, Kubernetes, CI/CD</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="soft" id="contact">
+  <div class="wrap">
+    <p class="kicker reveal">Contact</p>
+    <h2 class="reveal d1">Hiring for an AI or Python role?</h2>
+    <p class="sub reveal d2">I'm available now and can work in Canada, full-time or contract, in Montréal or remote.</p>
+    <div class="contact">
+      <div class="cta-card reveal">
+        <div class="glow" aria-hidden="true"></div>
+        <h3>Book a 20-minute call</h3>
+        <p>For hiring teams and for teams with a project in mind. Pick a time that suits you.</p>
+        <a class="btn btn-light" href="https://calendly.com/amitt-bhardwj" target="_blank" rel="noopener">Pick a time <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="card links-card reveal d1">
+        <a href="mailto:amitt.bhardwj@gmail.com">Email <span>amitt.bhardwj@gmail.com</span></a>
+        <a href="https://www.linkedin.com/in/amitt-bhardwj-7b9303290/" target="_blank" rel="noopener">LinkedIn <span>amitt-bhardwj ↗</span></a>
+        <a href="https://github.com/amittbhardwj" target="_blank" rel="noopener">GitHub <span>amittbhardwj ↗</span></a>
+        <a href="/assets/amitt-bhardwj-cv.pdf" download>CV <span>PDF ↓</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap"><span>© 2026 Amitt Bhardwj · Montréal</span><span><a href="https://pbxmtl.ca/en/" target="_blank" rel="noopener">pbxmtl.ca</a> · <a href="mailto:amitt.bhardwj@gmail.com">amitt.bhardwj@gmail.com</a></span></div></footer>
+
+<script src="/assets/fde-v2.js" defer></script>
+</body>
+</html>
