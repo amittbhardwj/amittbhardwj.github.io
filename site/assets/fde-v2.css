@@ -225,3 +225,4 @@ footer a{text-decoration:none}
 .form-ready.is-error{background:rgba(239,68,68,.1);color:#b91c1c}
 .email-line{margin-top:18px;font-size:14.5px;color:var(--ink-3)}
 .email-line a{color:var(--ink);font-weight:600}
+.nav-links a.btn-dark,.nav-links a.btn-dark:hover{color:#fff}
